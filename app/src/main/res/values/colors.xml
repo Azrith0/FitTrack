@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="colorPrimary">#1A6B4A</color>
+    <color name="colorPrimaryDark">#134D36</color>
+    <color name="colorAccent">#FF6B35</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1C1C1E</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_screen">#F2F2F7</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider_color">#E5E5EA</color>
+
+    <!-- State colors -->
+    <color name="color_error">#D32F2F</color>
+    <color name="color_success">#2E7D32</color>
+
+    <!-- Icon circle -->
+    <color name="icon_circle_bg">#EAF4EF</color>
+</resources>

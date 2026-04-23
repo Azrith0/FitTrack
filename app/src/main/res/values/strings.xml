@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitTrack</string>
+    <string name="app_tagline">Track your fitness journey</string>
+    <string name="add_workout">Log Workout</string>
+    <string name="save_workout">Save Workout</string>
+    <string name="delete_workout">Delete Workout</string>
+    <string name="workout_name">Workout Name</string>
+    <string name="workout_type">Workout Type</string>
+    <string name="duration_min">Duration (minutes)</string>
+    <string name="calories_kcal">Calories Burned (kcal)</string>
+    <string name="notes">Notes</string>
+    <string name="no_workouts">No workouts logged yet!\nTap + to add your first workout 🏃</string>
+    <string name="search_hint">Search by name or type…</string>
+    <string name="confirm_delete">Are you sure you want to delete this workout?</string>
+    <string name="delete_success">Workout deleted ✓</string>
+    <string name="add_success">Workout saved! 🎉</string>
+    <string name="stats_title">My Stats</string>
+    <string name="total_workouts">Total Workouts</string>
+    <string name="total_calories">Total Calories</string>
+    <string name="total_minutes">Total Minutes</string>
+    <string name="avg_duration">Avg Duration</string>
+</resources>
